@@ -10,6 +10,6 @@
     "FtbQuestFileRevisionMixin",
     "FtbServerQuestFileEditMixin"
   ],
-  "client": ["GuiGraphicsTooltipAccessor", "FtbViewQuestPanelSubmitterButtonMixin", "FtbBaseScreenGlassMixin", "FtbLibraryScreenGlassMixin", "FtbQuestScreenGlassMixin", "FtbQuestPanelGlassMixin", "FtbChapterPanelGlassMixin", "FtbOtherQuestScreenGlassMixin", "FtbQuestStatusGlassMixin"],
+  "client": ["GuiGraphicsTooltipAccessor", "FtbViewQuestPanelSubmitterButtonMixin", "FtbBaseScreenGlassMixin", "FtbLibraryScreenGlassMixin", "FtbQuestScreenGlassMixin", "FtbQuestPanelGlassMixin", "FtbChapterPanelGlassMixin", "FtbOtherQuestScreenGlassMixin", "FtbQuestStatusGlassMixin", "FtbQuestButtonHighlightMixin", "FtbQuestDependencyAccessor", "FtbQuestToolbarHighlightMixin"],
   "injectors": {"defaultRequire": 1}
 }
