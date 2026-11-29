@@ -1,4 +1,9 @@
 {
+  "gui.ftb_quest_nexus.quests.highlight.enable": "高亮未完成任务（H）",
+  "gui.ftb_quest_nexus.quests.highlight.disable": "关闭任务高亮（H）",
+  "gui.ftb_quest_nexus.quests.prerequisite.enable": "高亮卡住此任务的前置（亮青色表示当前可推进）",
+  "gui.ftb_quest_nexus.quests.prerequisite.disable": "关闭前置高亮",
+  "gui.ftb_quest_nexus.quests.prerequisite.clear": "当前任务没有前置阻塞",
   "block.ftb_quest_nexus.dishanhai_fumo": "dishanhai",
   "block.ftb_quest_nexus.beibeipuo_fumo": "BeiBeiPuo",
   "block.ftb_quest_nexus.fake_fumo": "假 Fumo",

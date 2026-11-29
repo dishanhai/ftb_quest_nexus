@@ -1,4 +1,9 @@
 {
+  "gui.ftb_quest_nexus.quests.highlight.enable": "Highlight incomplete quests (H)",
+  "gui.ftb_quest_nexus.quests.highlight.disable": "Turn off quest highlighting (H)",
+  "gui.ftb_quest_nexus.quests.prerequisite.enable": "Highlight blocking prerequisites (bright cyan shows what you can do now)",
+  "gui.ftb_quest_nexus.quests.prerequisite.disable": "Turn off prerequisite highlighting",
+  "gui.ftb_quest_nexus.quests.prerequisite.clear": "This quest has no blocking prerequisites",
   "block.ftb_quest_nexus.dishanhai_fumo": "dishanhai",
   "block.ftb_quest_nexus.beibeipuo_fumo": "BeiBeiPuo",
   "block.ftb_quest_nexus.fake_fumo": "Replica Fumo",

@@ -1,4 +1,9 @@
 {
+  "gui.ftb_quest_nexus.quests.highlight.enable": "醒目標示未完成任務（H）",
+  "gui.ftb_quest_nexus.quests.highlight.disable": "關閉任務醒目標示（H）",
+  "gui.ftb_quest_nexus.quests.prerequisite.enable": "標示卡住此任務的前置（亮青色表示目前可推進）",
+  "gui.ftb_quest_nexus.quests.prerequisite.disable": "關閉前置標示",
+  "gui.ftb_quest_nexus.quests.prerequisite.clear": "目前任務沒有前置阻礙",
   "block.ftb_quest_nexus.dishanhai_fumo": "dishanhai",
   "block.ftb_quest_nexus.beibeipuo_fumo": "BeiBeiPuo",
   "block.ftb_quest_nexus.fake_fumo": "假 Fumo",

@@ -11,6 +11,9 @@
     "FtbServerQuestFileEditMixin"
   ],
   "client": [
+    "FtbQuestButtonHighlightMixin",
+    "FtbQuestDependencyAccessor",
+    "FtbQuestToolbarHighlightMixin",
     "FtbViewQuestPanelSubmitterButtonMixin",
     "FtbBaseScreenGlassMixin",
     "FtbQuestScreenThemeMixin",
