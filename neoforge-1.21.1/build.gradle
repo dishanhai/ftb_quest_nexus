@@ -17,6 +17,11 @@ repositories {
 
 def sharedJava = fileTree('../src/main/java') {
     include 'com/dishanhai/ftb_quest_nexus/mixin/ShBetterUiFumoRegistrationMixin.java'
+    include 'com/dishanhai/ftb_quest_nexus/mixin/FtbQuestButtonHighlightMixin.java'
+    include 'com/dishanhai/ftb_quest_nexus/mixin/FtbQuestDependencyAccessor.java'
+    include 'com/dishanhai/ftb_quest_nexus/mixin/FtbQuestToolbarHighlightMixin.java'
+    include 'com/dishanhai/ftb_quest_nexus/client/QuestHighlight.java'
+    include 'com/dishanhai/ftb_quest_nexus/client/QuestHighlightButton.java'
     include 'com/dishanhai/ftb_quest_nexus/fumo/*.java'
     exclude '**/fumo/FumoRegistration.java'
     include 'com/dishanhai/ftb_quest_nexus/api/ftbq/**'
